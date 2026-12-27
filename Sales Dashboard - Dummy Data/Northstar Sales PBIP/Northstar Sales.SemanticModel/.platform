@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Northstar Sales"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "d41073e8-0ff3-4b50-86b0-ee338b739db4"
+  }
+}

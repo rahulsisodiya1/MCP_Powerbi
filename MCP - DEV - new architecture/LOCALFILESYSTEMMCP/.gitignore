@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.log
+.env
+coverage/
+.vscode/
+token-report.json
+token-report.md

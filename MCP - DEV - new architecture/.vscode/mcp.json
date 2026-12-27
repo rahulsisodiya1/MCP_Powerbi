@@ -1,0 +1,15 @@
+{
+  "servers": {
+    "localfilesystemmcp": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["C:\\Users\\Jyoti mehta\\Documents\\DEV\\Powerbi_MCP\\MCP - DEV - new architecture\\LOCALFILESYSTEMMCP\\dist\\index.js"],
+      "env": { "ORCHESTRATION_ENABLED": "true", "APPROVED_PROJECT_ROOTS": "C:\\Users\\Jyoti mehta\\Documents\\DEV\\Powerbi_MCP" }
+    },
+    "powerbi-modeling-mcp": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@microsoft/powerbi-modeling-mcp", "--start"]
+    }
+  }
+}
